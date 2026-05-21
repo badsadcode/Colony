@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashfall Colony</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="top-bar">
+      <div id="time-display">Day 1, 08:00</div>
+      <div id="speed-controls">
+        <button id="btn-pause">Pause</button>
+        <button id="btn-speed-1">1x</button>
+        <button id="btn-speed-2">2x</button>
+        <button id="btn-speed-3">3x</button>
+      </div>
+      <div id="resource-display">
+        Wood: <span id="res-wood">0</span> |
+        Metal: <span id="res-metal">0</span> |
+        Food: <span id="res-food">0</span> |
+        Medicine: <span id="res-medicine">0</span>
+      </div>
+    </div>
+
+    <div id="main-area">
+      <div id="left-panel">
+        <h3>Orders</h3>
+        <!-- Build/Jobs options placeholder -->
+        <button id="btn-save">Save Game</button>
+        <button id="btn-load">Load Game</button>
+        <button id="btn-delete">Delete Save</button>
+      </div>
+
+      <div id="map-container">
+        <canvas id="game-canvas"></canvas>
+      </div>
+
+      <div id="right-panel">
+        <h3>Details</h3>
+        <div id="detail-panel">
+          Select a tile or colonist.
+        </div>
+      </div>
+    </div>
+
+    <div id="bottom-log">
+      <h3>Log</h3>
+      <div id="log-messages"></div>
+    </div>
+  </div>
+
+  <script src="js/balance.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/colonists.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/save.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
